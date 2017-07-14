@@ -23,7 +23,7 @@
 # ApplicantIncome
 `applicantincome`: `ApplicantIncomeEnum`
 
-`borrowercharacteristics`: [BorrowerCharacteristic]
+`borrowercharacteristics`: [`BorrowerCharacteristic`]
 
 # ApplicantIncomEnum
 `LessThan50PercentOfMSAMedian`|`Between50And79PercentOfMSAMedian`|`Between80And99PercentOfMSAMedian`|`Between100And119PercentOfMSAMedia`|`GreaterThan120PercentOfMSAMedian`
@@ -34,17 +34,17 @@
 # RaceBorrowerCharacteristic
 `characteristic`: "Race"
 
-`races`: [RaceCharacteristic]
+`races`: [`RaceCharacteristic`]
 
 # EthnicityBorrowerCharacteristic
 `characteristic`: "Ethnicity"
 
-`ethnicities`: [EthnicityCharacteristic]
+`ethnicities`: [`EthnicityCharacteristic`]
 
 # MinorityStatusBorrowerCharacteristic
 `characteristic`: "Minority Status"
 
-`minoritystatus`: [MinorityStatusCharacteristic]
+`minoritystatus`: [`MinorityStatusCharacteristic`]
 
 # CharacteristicEnum
 `Race`|`Ethnicity`|`MinorityStatus`
@@ -53,31 +53,31 @@
 `RaceCharacteristic`|`EthnicityCharacteristic`|`MinorityStatusCharacteristic`
 
 # RaceCharacteristic
-`race`: RaceEnum
+`race`: `RaceEnum`
 
-`dispositions`: [Disposition]
+`dispositions`: [`Disposition`]
 
 # EthnicityCharacteristic
-`ethnicity`: EthnicityEnum
+`ethnicity`: `EthnicityEnum`
 
-`dispositions`: [Disposition]
+`dispositions`: [`Disposition`]
 
 # MinorityStatusCharacteristic
-`minoritystatus`: MinorityStatusEnum
+`minoritystatus`: `MinorityStatusEnum`
 
-`dispositions`: [Disposition]
+`dispositions`: [`Disposition`]
 
 # RaceEnum
-`AmericanIndianOrAlaskaNative`|Asian|BlackOrAfricanAmerican|HawaiianOrPacific|White|NotProvided|TwoOrMoreMinority|Joint
+`AmericanIndianOrAlaskaNative`|`Asian`|`BlackOrAfricanAmerican`|`HawaiianOrPacific`|`White`|`NotProvided`|`TwoOrMoreMinority`|`Joint`
 
 # EthnicityEnum
-`HispanicOrLatino`|NotHispanicOrLatino|NotAvailable|Joint
+`HispanicOrLatino`|`NotHispanicOrLatino`|`NotAvailable`|`Joint`
 
 # MinorityStatusEnum
 `WhiteNonHispanic`|`OtherIncludingHispanic`
 
 # Disposition
-`disposition`: ActionTakenTypeEnum
+`disposition`: `ActionTakenTypeEnum`
 
 `count`
 
