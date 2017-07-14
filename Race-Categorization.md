@@ -35,7 +35,7 @@ THEN
 
 This is also true for Applicant Race: 1 = 2, 3, or 4
 
-# Two or more minorities
+## Two or more minorities
 
 IF
 
