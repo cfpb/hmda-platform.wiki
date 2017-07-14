@@ -1,7 +1,7 @@
-# ReportTypeEnum
+## ReportTypeEnum
 `Disclosure`|`Aggregate`|`Nationwide`
 
-# MSA
+## MSA
 `id`
 
 `name`
@@ -10,7 +10,7 @@
 
 `state_name`
 
-## Example
+### Example
 ```json
 "msa": {
         "id": "11500", 
@@ -20,70 +20,70 @@
     }
 ```
 
-# ApplicantIncome
+## ApplicantIncome
 `applicantincome`: `ApplicantIncomeEnum`
 
 `borrowercharacteristics`: [`BorrowerCharacteristic`]
 
-# ApplicantIncomEnum
+## ApplicantIncomEnum
 `LessThan50PercentOfMSAMedian`|`Between50And79PercentOfMSAMedian`|`Between80And99PercentOfMSAMedian`|`Between100And119PercentOfMSAMedia`|`GreaterThan120PercentOfMSAMedian`
 
-# BorrowerCharacteristic
+## BorrowerCharacteristic
 `RaceBorrowerCharacteristic`|`EthnicityBorrowerCharacteristic`|`MinorityStatusBorrowerCharacteristic`
 
-# RaceBorrowerCharacteristic
+## RaceBorrowerCharacteristic
 `characteristic`: "Race"
 
 `races`: [`RaceCharacteristic`]
 
-# EthnicityBorrowerCharacteristic
+## EthnicityBorrowerCharacteristic
 `characteristic`: "Ethnicity"
 
 `ethnicities`: [`EthnicityCharacteristic`]
 
-# MinorityStatusBorrowerCharacteristic
+## MinorityStatusBorrowerCharacteristic
 `characteristic`: "Minority Status"
 
 `minoritystatus`: [`MinorityStatusCharacteristic`]
 
-# CharacteristicEnum
+## CharacteristicEnum
 `Race`|`Ethnicity`|`MinorityStatus`
 
-# Characteristic
+## Characteristic
 `RaceCharacteristic`|`EthnicityCharacteristic`|`MinorityStatusCharacteristic`
 
-# RaceCharacteristic
+## RaceCharacteristic
 `race`: `RaceEnum`
 
 `dispositions`: [`Disposition`]
 
-# EthnicityCharacteristic
+## EthnicityCharacteristic
 `ethnicity`: `EthnicityEnum`
 
 `dispositions`: [`Disposition`]
 
-# MinorityStatusCharacteristic
+## MinorityStatusCharacteristic
 `minoritystatus`: `MinorityStatusEnum`
 
 `dispositions`: [`Disposition`]
 
-# RaceEnum
+## RaceEnum
 `AmericanIndianOrAlaskaNative`|`Asian`|`BlackOrAfricanAmerican`|`HawaiianOrPacific`|`White`|`NotProvided`|`TwoOrMoreMinority`|`Joint`
 
-# EthnicityEnum
+## EthnicityEnum
 `HispanicOrLatino`|`NotHispanicOrLatino`|`NotAvailable`|`Joint`
 
-# MinorityStatusEnum
+## MinorityStatusEnum
 `WhiteNonHispanic`|`OtherIncludingHispanic`
 
-# Disposition
+## Disposition
 `disposition`: `ActionTakenTypeEnum`
 
 `count`
 
 `value`
 
-## Example
+### Example
 ```json
 {
   "disposition": "Applications Received", 
