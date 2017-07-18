@@ -62,7 +62,8 @@ THEN
 ## White
 IF
 
-* Applicant Race: 1 = 5
+* Applicant Race: 1 = 5 and
+Applicant Race: 2, 3, 4, 5 = blank
 
 AND
 
