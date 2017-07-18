@@ -66,7 +66,7 @@ IF
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, 5 = 5, 6, 7, or 8
 
 THEN
 
