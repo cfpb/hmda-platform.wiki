@@ -31,7 +31,7 @@ Applicants are shown only in one ethnicity category. For purposes of categorizat
 ## Note 9 - Borrower/Applicant Income
 Applicants are categorized by the ratio of their reported income to the median family income of the MSA/MD. The median family income of the MSA/MD is computed by the FFIEC using data from the Annual American Community Survey.
 
-## Note 10 - Census Tract Characteristics
+## Note 10 - Type of Census Tract
 The type of census tract is based on demographic information from the 2015 census and the 2011-2015 American Community Survey 5-year estimates. It is not based on reported applicant characteristics.
 
 ## Note 11 - Census Tract Racial/Ethnic Composition
@@ -49,10 +49,10 @@ Excludes census tracts with no reported income
 ## Note 14 - Totals
 "Total" includes all applications or loans, as applicable, for the indicated category, and may not sum items in the body of the table.
 
-## Note 15 - Pricing Information
+## Note 15 - No Reported Pricing Data
 Includes loans in which the annual percentage rate was below the threshold for reporting, and loans for which no annual percentage rate was available for calculating rate spread because the loan was not subject to Regulation Z. It does not include purchased loans or applications that did not result in originations.
 
-## Note 16 - Pricing Information
+## Note 16 - Percentage Points Above Average Prime Offer Rate
 The annual percentage rate threshold for reporting pricing information is 1.5 percentage points above the applicable average prime offer rate for first-lien loans or 3.5 percentage points above the applicable average prime offer rate for junior-lien loans
 
 ## Note 17 - HOEPA Loans
@@ -70,4 +70,14 @@ Applications received equals the total number of loans originated, applications 
 ## Note 21 - All Other Tracts
 Includes census tracts with no reported income
 
+## Note 22 - Denial Reasons Totals
+Institutions are not required to report reasons for loan denials. "Total" includes cases where multiple reasons were reported.
 
+## Note 23 - Median Age of Homes
+Census tracts are grouped according to median age. Since the census data on housing stock are categorized in intervals of several years, the median housing stock age for a census tract is determined by calculating the mid-point of the interval in which the median unit falls. The tracts are grouped in this table by the time period in which the median unit was built. Census tracts where the median age is unknown are grouped in the "age unknown" category.
+
+## Note 30 - Mean Percentage Points Above Average Prime Offer Rate
+For each loan category, the dollar weighted mean spread is calculated by multiplying each loan with a reported price spread times the dollar amount of the loan and dividing the sum of these dollar weighted loan prices by the total dollar amount of loans in the product category.
+
+## Note 31 - Median Percentage Points Above Average Prime Offer Rate
+For each loan category, the dollar weighted median spread is calculated for each loan with a reported price by weighting each loan as represented by its rate spread using the dollar size of the loan amount, then finding the rate spread of the loan at the midpoint of this distribution of loan dollars.
