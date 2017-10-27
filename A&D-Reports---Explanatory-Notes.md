@@ -2,13 +2,50 @@
 * When categorizing into groups, percentages are not rounded. If there are no data reported for a particular table, that table will not be reported. The "#" means number of applications or loans, as applicable. Tables that report loan pricing information (Table 3-2, all tables in the 11 series, Table 12-2 and Summary Table B) exclude loans with application dates before January 1, 2004, with the exception that the HOEPA loans column or row reflects activity for the full year. On the National Aggregate Reports, tables that show census information (Table 3-1, all tables in the 4, 5, 7 and 8 series, Table 9, all tables in the 11 series, Tables 12-1 and 12-2, and Summary Table A-4) include loans made in rural areas.
 
 ## Note 1 - Census Data
-All census tract and county definitions and population counts will be based on the 2016 census. The census tract median family income percentage will be based on the 2011-2015 American Community Survey 5-year estimates.
+All census tract and county definitions and population counts will be based on the 2015 census. The census tract median family income percentage will be based on the 2011-2015 American Community Survey 5-year estimates.
 
 ## Note 2 - Invalid Geographic Identifiers; Invalid MSA/MD Numbers
 The "Invalid Geographic Identifiers" row contains data when financial institutions have reported state codes, county codes or census tract numbers that do not conform with 2010 census definitions, or when this information was not reported by the institution. The "Invalid MSA/MD Numbers" row contains data when financial institutions have reported invalid MSA/MD codes as defined by the U.S. Office of Management and Budget.
 
-Note 3 - 
+## Note 3 - MSA/MD
 Includes data on loans in this MSA/MD from institutions with a home or branch office in this MSA/MD, and from certain institutions without such an office. 
 
-Note 4 - % Minority Population
+## Note 4 - % Minority Population
 In Aggregate Table 1, percentage minority population ("% min pop") means, for a particular census tract, the percentage of persons of minority races and whites of Hispanic or Latino origin in relation to the census tract's total population. Percentages are rounded to the nearest full percentage point.
+
+## Note 5 - Borrower/Applicant Race
+Applicants are shown only in one race category. For purposes of categorization, the general rule is: the race (including situations where race was reported as not provided or not applicable) of the application is categorized by the race of the first person listed on the application, unless the "joint" race definition applies. ("joint" means one applicant reports a single race designation of "white" and the other applicant reports one or more minority racial designations). If the "joint" definition does not apply, the race of the first person on the application is designated as follows:
+* the reported race when a single racial designation is reported
+* "2 or more minority races" when two or more minority racial designations are reported; or
+* the minority race when two racial designations are reported and one is white
+
+## Note 6 - Data Not Available
+"Not Available" includes situations where information was reported as not provided or not applicable. For the income classification, zeros and invalid codes are included.
+
+## Note 7 - Borrower/Applicant Ethnicity
+Applicants are shown only in one ethnicity category. For purposes of categorization, the general rule is: the ethnicity (including situations where ethnicity was reported as not provided or not applicable) of the application is categorized by the ethnicity of the first person listed on the application, unless the "joint" ethnicity definition applies. ("joint" means one applicant reports ethnicity designation as Hispanic or Latino and the other applicant reports ethnicity as Not Hispanic or Latino).
+
+## Note 8 - Borrower/Applicant Minority Status
+"Minority Status" combines information reported on race and ethnicity. "White Non-Hispanic" consists of applicants of white race who are not of Hispanic or Latino origin. The "Others, including Hispanic" category consists of applicants of minority races or Hispanic or Latino origin. Applicants not shown are Non-Hispanics where race is not available, whites where ethnicity is not available and those where both race and ethnicity are not available.
+
+## Note 9 - Borrower/Applicant Income
+Applicants are categorized by the ratio of their reported income to the median family income of the MSA/MD. The median family income of the MSA/MD is computed by the FFIEC using data from the Annual American Community Survey.
+
+## Note 10 - Census Tract Characteristics
+The type of census tract is based on demographic information from the 2015 census and the 2011-2015 American Community Survey 5-year estimates. It is not based on reported applicant characteristics.
+
+## Note 11 - Census Tract Racial/Ethnic Composition
+"Minority" means (1) all races other than white and (2) whites of Hispanic or Latino origin.
+
+## Note 12 - Census Tract Income
+* Low Income: census tracts where the median family income is less than 50% of the median MSA/MD income, based on the 2011-2015 American Community Survey 5-year estimates
+* Moderate Income: census tracts where the median family income is at least 50% and less than 80% of the median MSA/MD income
+* Middle Income: census tracts where the median family income is at least 80% and less than 120% of the median MSA/MD income
+* Upper Income: census tracts where the median family income is 120% or more of the median MSA/MD income
+
+## Note 13 - Census Tract Income
+Excludes census tracts with no reported income
+
+## Note 14 - Totals
+"Total" includes all applications or loans, as applicable, for the indicated category, and may not sum items in the body of the table.
+
