@@ -67,6 +67,7 @@ Applicants are shown in one gender category only. For purposes of categorization
 ## Note 20 - Applications Received
 Applications received equals the total number of loans originated, applications approved but not accepted, applications denied, applications withdrawn, and files closed for incompleteness; excludes loans purchased, preapproval requests denied, and preapproval requests approved but not accepted.
 
-## Note 21 - Census Tract Income Totals
+## Note 21 - All Other Tracts
 Includes census tracts with no reported income
+
 
