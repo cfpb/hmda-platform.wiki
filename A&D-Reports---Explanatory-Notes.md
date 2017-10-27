@@ -37,15 +37,36 @@ The type of census tract is based on demographic information from the 2015 censu
 ## Note 11 - Census Tract Racial/Ethnic Composition
 "Minority" means (1) all races other than white and (2) whites of Hispanic or Latino origin.
 
-## Note 12 - Census Tract Income
+## Note 12 - Census Tract Income (1 of 2)
 * Low Income: census tracts where the median family income is less than 50% of the median MSA/MD income, based on the 2011-2015 American Community Survey 5-year estimates
 * Moderate Income: census tracts where the median family income is at least 50% and less than 80% of the median MSA/MD income
 * Middle Income: census tracts where the median family income is at least 80% and less than 120% of the median MSA/MD income
 * Upper Income: census tracts where the median family income is 120% or more of the median MSA/MD income
 
-## Note 13 - Census Tract Income
+## Note 13 - Census Tract Income (2 of 2)
 Excludes census tracts with no reported income
 
 ## Note 14 - Totals
 "Total" includes all applications or loans, as applicable, for the indicated category, and may not sum items in the body of the table.
+
+## Note 15 - Pricing Information
+Includes loans in which the annual percentage rate was below the threshold for reporting, and loans for which no annual percentage rate was available for calculating rate spread because the loan was not subject to Regulation Z. It does not include purchased loans or applications that did not result in originations.
+
+## Note 16 - Pricing Information
+The annual percentage rate threshold for reporting pricing information is 1.5 percentage points above the applicable average prime offer rate for first-lien loans or 3.5 percentage points above the applicable average prime offer rate for junior-lien loans
+
+## Note 17 - HOEPA Loans
+Loans covered by the Home Ownership and Equity Protection Act of 1994 (HOEPA)
+
+## Note 18 - Borrower/Applicant Gender Totals
+"Total" includes those cases where gender was reported and where this information was not available. 
+
+## Note 19 - Borrower/Applicant Gender
+Applicants are shown in one gender category only. For purposes of categorization, the general rule is: the gender (including situations where gender was reported as not provided or not applicable) of the application is categorized by the gender of the first person listed on the application unless the "joint" gender definition applies. ("joint" means one applicant reports gender as male and the other applicant reports gender as female.)
+
+## Note 20 - Applications Received
+Applications received equals the total number of loans originated, applications approved but not accepted, applications denied, applications withdrawn, and files closed for incompleteness; excludes loans purchased, preapproval requests denied, and preapproval requests approved but not accepted.
+
+## Note 21 - Census Tract Income Totals
+Includes census tracts with no reported income
 
