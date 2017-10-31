@@ -76,6 +76,24 @@ Institutions are not required to report reasons for loan denials. "Total" includ
 ## Note 23 - Median Age of Homes
 Census tracts are grouped according to median age. Since the census data on housing stock are categorized in intervals of several years, the median housing stock age for a census tract is determined by calculating the mid-point of the interval in which the median unit falls. The tracts are grouped in this table by the time period in which the median unit was built. Census tracts where the median age is unknown are grouped in the "age unknown" category.
 
+## Note 24 - Principal City of MSA/MD
+For MSA/MDs with more than one principal city, all principal cities are included. 
+
+## Note 25 - MSA/MD less Principal City
+"MSA/MD less Principal City" includes all census tracts outside the principal city (or cities) but within the MSA/MD.
+
+## Note 26 - Tract Unknown
+The "Tract Unknown" row contains data when financial institutions reported tract numbers that do not conform with 2010 census definitions, or when financial institutions did not report this information.
+
+## Note 27 - County Unknown
+The "County Unknown" row contains data when financial institutions reported state and county code combinations that do not conform with 2010 census definitions, or when financial institutions did not report the county. 
+
+## Note 28 - Total Applications
+"Total Applications" equals the total number of loans originated, applications approved but not accepted, applications denied, applications withdrawn, and files closed for incompleteness; excludes loans purchased, preapproval requests denied and preapproval requests approved but not accepted. However, for summary tables at the institution-wide level, "Total Applications" also includes preapproval requests denied and preapproval requests approved but not accepted.
+
+## Note 29 - Preapprovals Approved but not Accepted 
+Reporting preapprovals approved but not accepted is optional; therefore, the numbers in this category may not be consistently reported across institutions. 
+
 ## Note 30 - Mean Percentage Points Above Average Prime Offer Rate
 For each loan category, the dollar weighted mean spread is calculated by multiplying each loan with a reported price spread times the dollar amount of the loan and dividing the sum of these dollar weighted loan prices by the total dollar amount of loans in the product category.
 
