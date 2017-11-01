@@ -59,7 +59,7 @@ The annual percentage rate threshold for reporting pricing information is 1.5 pe
 Loans covered by the Home Ownership and Equity Protection Act of 1994 (HOEPA)
 
 ## Note 18 - Borrower/Applicant Gender Totals
-"Total" includes those cases where gender was reported and where this information was not available. 
+"Total" includes all LARs (yes, including the ones that don't fit into any Gender category). The result is that the sum of the segmented data lines doesn't equal the total line. 
 
 ## Note 19 - Borrower/Applicant Gender
 Applicants are shown in one gender category only. For purposes of categorization, the general rule is: the gender (including situations where gender was reported as not provided or not applicable) of the application is categorized by the gender of the Applicant (not the CoApplicant) unless the "joint" gender definition applies. ("joint" means one applicant reports gender as male and the other applicant reports gender as female.)
