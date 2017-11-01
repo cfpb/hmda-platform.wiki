@@ -62,7 +62,7 @@ Loans covered by the Home Ownership and Equity Protection Act of 1994 (HOEPA)
 "Total" includes those cases where gender was reported and where this information was not available. 
 
 ## Note 19 - Borrower/Applicant Gender
-Applicants are shown in one gender category only. For purposes of categorization, the general rule is: the gender (including situations where gender was reported as not provided or not applicable) of the application is categorized by the gender of the first person listed on the application unless the "joint" gender definition applies. ("joint" means one applicant reports gender as male and the other applicant reports gender as female.)
+Applicants are shown in one gender category only. For purposes of categorization, the general rule is: the gender (including situations where gender was reported as not provided or not applicable) of the application is categorized by the gender of the Applicant (not the CoApplicant) unless the "joint" gender definition applies. ("joint" means one applicant reports gender as male and the other applicant reports gender as female.)
 
 ## Note 20 - Applications Received
 Applications received equals the total number of loans originated, applications approved but not accepted, applications denied, applications withdrawn, and files closed for incompleteness; excludes loans purchased, preapproval requests denied, and preapproval requests approved but not accepted.
