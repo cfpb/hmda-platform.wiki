@@ -24,7 +24,7 @@ THEN
 
 * Categorize as American Indian or Alaska Native (1)
 
-This is also true for Applicant Race: =3 
+This is also true for Applicant Race: 1 = 2 (encompassing 2, 21, 22, 23, 24, 25, 26 and 27) 3, or 4 (encompassing 4, 41, 42, 43, 44, and 45)
 
 
 IF
