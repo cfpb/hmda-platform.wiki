@@ -1,3 +1,12 @@
+## Aggregation of Disaggregated Race Information
+
+IF
+* Applicant Race: 1, 2, 3, 4 or 5 is 21, 22, 23, 24, 25, 26, and/or 27, then the Applicant Race in that field is aggregated to Asian (Code 2). 
+
+* Applicant Race: 1, 2, 3, 4 or 5 is 41, 42, 43, 44, and/or 45, then Applicant Race in that field is aggregated to Native Hawaiian or Other Pacific Islander (Code 4) 
+
+* Disaggregated applicant races are aggregated up and counted only once (i.e. reporting three different Asian subcategories still just rolls up to Asian). 
+
 ## Minority Race
 
 IF
@@ -15,7 +24,7 @@ THEN
 
 * Categorize as American Indian or Alaska Native (1)
 
-This is also true for Applicant Race: 1 = 2, 3, or 4
+This is also true for Applicant Race: =3 
 
 
 IF
@@ -33,7 +42,7 @@ AND
 THEN
 * Categorize as American Indian or Alaska Native (1)
 
-This is also true for Applicant Race: 1 = 2, 3, or 4
+This is also true for Applicant Race: 1 = 2 (encompassing 2, 21, 22, 23, 24, 25, 26 and 27) 3, or 4 (encompassing 4, 41, 42, 43, 44, and 45)
 
 ## Two or more minorities
 
