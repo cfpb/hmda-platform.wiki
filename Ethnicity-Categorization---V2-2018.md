@@ -12,7 +12,7 @@ IF
 
 AND
 
-*Applicant Ethnicity: 2, 3, 4 and 5 are blank
+* Applicant Ethnicity: 2, 3, 4 and 5 are blank
 
 AND
 * Co-Applicant Ethnicity: 1, 2, 3 4 or 5 does not equal Not Hispanic or Latino (Code 2) 
@@ -47,7 +47,6 @@ AND
 THEN
 * Categorize as Joint
 
-
 IF
 * Applicant Ethnicity: 1 = Not Hispanic or Latino (2)
 
@@ -62,11 +61,11 @@ THEN
 
 IF
 
-Applicant has more than one ethnicity (1 and 2 in the 5 ethnicity fields)
+* Applicant has more than one ethnicity (1 and 2 in the 5 ethnicity fields)
 
 OR
 
-Co-Applicant has more than one ethnicity (1 and 2 in the 5 ethnicity fields)
+* Co-Applicant has more than one ethnicity (1 and 2 in the 5 ethnicity fields)
 
 THEN
 
