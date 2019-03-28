@@ -36,42 +36,30 @@ THEN
 ## Joint 
 
 IF
-* Applicant Ethnicity: 1 = Hispanic or Latino (1)
-
-AND 
-* Applicant Ethnicity: 2, 3, 4 and 4 are Blank
+* Applicant Ethnicity: 1, 2, 3, 4 or 5 = Hispanic or Latino (1, 11, 12, 13 and/or 14)
 
 AND
-* Co-Applicant Ethnicity:1  = Not Hispanic or Latino (2)
-
-AND 
-* Co-Applicant Ethnicity: 2, 3, 4 and 5 are Blank
+* Co-Applicant Ethnicity: 1, 2, 3, 4 or 5  = Not Hispanic or Latino (2)
 
 THEN
 * Categorize as Joint
 
 IF
-* Applicant Ethnicity: 1 = Not Hispanic or Latino (2)
-
-AND 
-* Applicant Ethnicity: 2, 3, 4 and 4 are Blank
+* Applicant Ethnicity: 1, 2, 3, 4 or 5 = Not Hispanic or Latino (2)
 
 AND
-* Co-Applicant Ethnicity: 1 = Hispanic or Latino (1)
-
-AND
-* Co-Applicant Ethnicity: 2, 3, 4 are Blank
+* Co-Applicant Ethnicity: 1, 2, 3, 4 or 5 = Hispanic or Latino (1, 11, 12, 13, or 14)
 
 THEN
 * Categorize as Joint
 
 IF
 
-* Applicant has more than one ethnicity (1 and 2 in the 5 ethnicity fields)
+* Applicant has more than one ethnicity (1, 11, 12, 13, and/or 14 AND 2 in the 5 ethnicity fields)
 
 OR
 
-* Co-Applicant has more than one ethnicity (1 and 2 in the 5 ethnicity fields)
+* Co-Applicant has more than one ethnicity (1, 11, 12, 13, and/or 14 AND 2 in the 5 ethnicity fields)
 
 THEN
 
