@@ -8,7 +8,7 @@
 ## Hispanic or Latino
 
 IF
-* Applicant Ethnicity:1 = Hispanic or Latino (1, 11, 12, 13 or 14)
+* Applicant Ethnicity:1 = Hispanic or Latino (1, 11, 12, 13 or 14) 
 
 AND
 
@@ -20,6 +20,16 @@ AND
 THEN
 * Categorize as Hispanic or Latino (1)
 
+IF
+* Applicant Ethnicity:1, 2, 3, 4 and 5 contain only Hispanic codes (1, 11, 12, 13 and/or 14)
+
+AND
+* Co-Applicant Ethnicity: 1, 2, 3 4 or 5 does not equal Not Hispanic or Latino (Code 2) 
+
+THEN
+* Categorize as Hispanic or Latino (1)
+
+
 ## Not Hispanic or Latino
 IF
 * Applicant Ethnicity:1 = Not Hispanic or Latino (Code 2)
@@ -28,7 +38,7 @@ AND
 * Applicant Ethnicity: 2, 3, 4 and 5 are blank
 
 AND
-* Co-Applicant Ethnicity: 1, 2, 3, 4 and 5 does not equal 1 (11, 12, 13, or 14)
+* Co-Applicant Ethnicity: 1, 2, 3, 4 and 5 does not equal 1, 11, 12, 13, and/or 14
 
 THEN
 * Categorize as Not Hispanic or Latino (2)
