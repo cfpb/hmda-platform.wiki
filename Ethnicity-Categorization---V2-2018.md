@@ -1,6 +1,6 @@
 ## Aggregation of Disaggregated Ethnicity Information
 
-* If Applicant Ethnicity: 1, 2, 3, 4 or 5 is 11, 12, 13, and/or 14, then the Applicant Ethnicity in that field is aggregated to Hispanic or Latino (Code 1). 
+* If Applicant or Co-Applicant Ethnicity: 1, 2, 3, 4 or 5 is 11, 12, 13, and/or 14, then the Applicant Ethnicity in that field is aggregated to Hispanic or Latino (Code 1). 
 
 * Disaggregated applicant and co-applicant ethnicities are aggregated up and counted only once (i.e. reporting three different Hispanic subcategories still just rolls up to Hispanic and is counted only once). 
 
