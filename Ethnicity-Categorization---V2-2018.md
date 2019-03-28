@@ -42,7 +42,10 @@ AND
 * Applicant Ethnicity: 2, 3, 4 and 4 are Blank
 
 AND
-* Co-Applicant Ethnicity:1, 2, 3 4 or 5 = Not Hispanic or Latino (2)
+* Co-Applicant Ethnicity:1  = Not Hispanic or Latino (2)
+
+AND 
+* Co-Applicant Ethnicity: 2, 3, 4 and 5 are Blank
 
 THEN
 * Categorize as Joint
@@ -54,7 +57,10 @@ AND
 * Applicant Ethnicity: 2, 3, 4 and 4 are Blank
 
 AND
-* Co-Applicant Ethnicity: 1, 2, 3 4 or 5 = Hispanic or Latino (1)
+* Co-Applicant Ethnicity: 1 = Hispanic or Latino (1)
+
+AND
+* Co-Applicant Ethnicity: 2, 3, 4 are Blank
 
 THEN
 * Categorize as Joint
