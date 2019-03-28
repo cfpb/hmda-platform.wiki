@@ -28,7 +28,7 @@ AND
 * Applicant Ethnicity: 2, 3, 4 and 5 are blank
 
 AND
-* Co-Applicant Ethnicity: 1, 2, 3, 4 and 5 equals 2, 3, 4, or 5
+* Co-Applicant Ethnicity: 1, 2, 3, 4 and 5 does not equal 1 (11, 12, 13, or 14)
 
 THEN
 * Categorize as Not Hispanic or Latino (2)
