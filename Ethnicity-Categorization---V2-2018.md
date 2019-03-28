@@ -73,7 +73,7 @@ OR
 
 THEN
 
-Categorize as Joint
+* Categorize as Joint
 
 ## Ethnicity Not Available
 IF
