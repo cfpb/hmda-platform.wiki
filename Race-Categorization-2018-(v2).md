@@ -26,6 +26,7 @@ THEN
 
 This is also true for Applicant Race: 1 = 2 (encompassing 2, 21, 22, 23, 24, 25, 26 and 27) 3, or 4 (encompassing 4, 41, 42, 43, 44, and 45)
 
+KO: Add condition detailing if Only minority races of the same disaggregated/aggregate category exist in Race: 1-5, then categorize as that minority. 
 
 IF
 
@@ -43,6 +44,8 @@ THEN
 * Categorize as American Indian or Alaska Native (1)
 
 This is also true for Applicant Race: 1 = 2 (encompassing 2, 21, 22, 23, 24, 25, 26 and 27) 3, or 4 (encompassing 4, 41, 42, 43, 44, and 45)
+
+KO: Add condition detailing if Only minority races of the same disaggregated/aggregate category exist in Race: 1-5, then categorize as that minority. 
 
 ## Two or more minorities
 
