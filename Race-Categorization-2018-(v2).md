@@ -48,7 +48,7 @@ This is also true for Applicant Race: 1 = 2 (encompassing 2, 21, 22, 23, 24, 25,
 
 IF
 
-* Applicant has more than one minority race (1, 2, 3, or 4 in more than 1 of the 5 race data fields)
+* Applicant has more than one minority race (1, 2 (21, 22, 23, 24, 25, 26 or 27), 3, or 4 (41, 42, 43, 44, or 45) in more than 1 of the 5 race data fields)
 
 AND
 
@@ -89,7 +89,7 @@ THEN
 
 IF
 
-* Applicant or Co-Applicant has one or more minority race (1, 2, 3, or 4)
+* Applicant or Co-Applicant has one or more minority race (1, 2 (21, 22, 23, 24, 25, 26 or 27), 3, or 4 (41, 42, 43, 44, or 45))
 
 AND
 
