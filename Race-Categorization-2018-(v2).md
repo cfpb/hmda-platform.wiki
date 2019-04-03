@@ -5,7 +5,16 @@ IF
 
 * Applicant Race: 1, 2, 3, 4 or 5 is 41, 42, 43, 44, and/or 45, then Applicant Race in that field is aggregated to Native Hawaiian or Other Pacific Islander (Code 4) 
 
-* Disaggregated applicant races are aggregated up and counted only once (i.e. reporting three different Asian subcategories still just rolls up to Asian). 
+* Disaggregated applicant races are aggregated up and counted only once (i.e. reporting three different Asian subcategories still just rolls up to Asian).
+
+## Free Form Text Only
+
+IF
+* Race of Applicant or Borrower: 1 is blank
+
+THEN
+
+* Categorize as Free Form Text Only
 
 ## Minority Race
 
