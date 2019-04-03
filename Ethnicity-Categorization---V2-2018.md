@@ -13,6 +13,13 @@ THEN
 
 * Categorize as Free Form Text Only
 
+## Ethnicity Not Available
+IF
+* Applicant Ethnicity = (3) or (4)
+
+THEN
+* Categorize as Ethnicity not available
+
 ## Hispanic or Latino
 
 IF
