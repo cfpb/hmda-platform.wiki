@@ -4,6 +4,14 @@
 
 * Disaggregated applicant and co-applicant ethnicities are aggregated up and counted only once (i.e. reporting three different Hispanic subcategories still just rolls up to Hispanic and is counted only once). 
 
+## Free Form Text Only
+
+IF
+* Ethnicity of Applicant or Borrower: 1 is blank
+
+THEN
+
+* Categorize as Free Form Text Only
 
 ## Hispanic or Latino
 
