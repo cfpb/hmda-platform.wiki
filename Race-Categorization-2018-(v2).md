@@ -103,11 +103,23 @@ THEN
 
 IF
 
-* Applicant or Co-Applicant has one or more minority race (1, 2 (21, 22, 23, 24, 25, 26 or 27), 3, or 4 (41, 42, 43, 44, or 45))
+* Applicant Race 1-5 has one or more minority race (1, 2 (21, 22, 23, 24, 25, 26 or 27), 3, or 4 (41, 42, 43, 44, or 45))
 
 AND
 
-* Applicant Race: 1 or Co-applicant Race: 1 equals White (5) and all else are blank
+* Co-Applicant Race: 1 - 5 or 1 equals White (5)
+
+THEN
+
+* Categorize as Joint
+
+IF
+
+* Co-Applicant Race: 1-5 has one or more minority race (1, 2 (21, 22, 23, 24, 25, 26 or 27), 3, or 4 (41, 42, 43, 44, or 45))
+
+AND
+
+* Applicant Race: 1 equals White (5) and all else are blank
 
 THEN
 
