@@ -16,6 +16,16 @@ THEN
 
 * Categorize as Free Form Text Only
 
+## Race Not Available
+
+IF
+
+* Applicant Race: 1 = 6 or 7
+
+THEN
+
+* Categorize as Race not available
+
 ## Minority Race
 
 IF
@@ -70,15 +80,7 @@ THEN
 
 * Categorize as 2 or more minority races
 
-## Race Not Available
 
-IF
-
-* Applicant Race: 1 = 6 or 7
-
-THEN
-
-* Categorize as Race not available
 
 ## White
 IF
