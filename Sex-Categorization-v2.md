@@ -1,5 +1,5 @@
 
-## Ethnicity Not Available
+## Sex Not Available
 IF
 * Sex of Applicant or Borrower = (3) or (4)
 
