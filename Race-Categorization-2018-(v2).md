@@ -39,7 +39,7 @@ AND
 
 THEN
 
-* Categorize as American Indian or Alaska Native (1)
+* Categorize as American Indian or Alaska Native 
 
 **IF**
 * Applicant Race: 1 = Asian (2, 22, 23, 24, 25, 26 or 27)
@@ -54,7 +54,7 @@ AND
 
 THEN
 
-* Categorize as Asian (2)
+* Categorize as Asian 
 
 **IF**
 * Applicant Race: 1 = Black or African American (3)
@@ -69,7 +69,7 @@ AND
 
 THEN
 
-* Categorize as Black or African American (3)
+* Categorize as Black or African American 
 
 **IF**
 * Applicant Race: 1 = Native Hawaiian or Pacific Islander (4, 41, 42, 43, 44, or 45)
@@ -84,7 +84,7 @@ AND
 
 THEN
 
-* Categorize as Native Hawaiian or Pacific Islander (4)
+* Categorize as Native Hawaiian or Pacific Islander 
 
 **IF**
 
@@ -103,7 +103,7 @@ AND
 * Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
 
 THEN
-* Categorize as American Indian or Alaska Native (1)
+* Categorize as American Indian or Alaska Native 
 
 **IF**
 
@@ -122,7 +122,7 @@ AND
 * Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
 
 THEN
-* Categorize as Asian (2)
+* Categorize as Asian 
 
 **IF**
 
@@ -141,7 +141,7 @@ AND
 * Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
 
 THEN
-* Categorize as Black or African American (3)
+* Categorize as Black or African American 
 
 **IF**
 
@@ -160,7 +160,7 @@ AND
 * Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
 
 THEN
-* Categorize as Native Hawaiian or Pacific Islander (4)
+* Categorize as Native Hawaiian or Pacific Islander 
 
 **IF**
 * Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 2, 21, 22, 23, 24, 25, 26, 27 or 5
@@ -182,7 +182,7 @@ AND
 
 THEN
 
-* Categorize as Native Hawaiian or Pacific Islander (2)
+* Categorize as Native Hawaiian or Pacific Islander 
 
 ## Two or more minorities
 
@@ -199,6 +199,7 @@ THEN
 * Categorize as 2 or more minority races
 
 ## White
+
 **IF**
 
 * Applicant Race: 1 = 5  
