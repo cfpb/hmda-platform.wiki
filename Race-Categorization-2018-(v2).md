@@ -18,7 +18,7 @@ THEN
 
 ## Race Not Available
 
-2) IF
+**IF**
 
 * Applicant Race: 1 = 6 or 7
 
@@ -28,7 +28,7 @@ THEN
 
 ## Minority Race
 
-3) IF
+**IF**
 * Applicant Race: 1 = American Indian or Alaska Native (1)
 
 AND
@@ -43,7 +43,7 @@ THEN
 
 * Categorize as American Indian or Alaska Native (1)
 
-4) IF
+**IF**
 * Applicant Race: 1 = Asian (2, 22, 23, 24, 25, 26 or 27)
 
 AND
@@ -58,7 +58,7 @@ THEN
 
 * Categorize as Asian (2)
 
-5) IF
+**IF**
 * Applicant Race: 1 = Black or African American (3)
 
 AND
@@ -73,7 +73,7 @@ THEN
 
 * Categorize as Black or African American (3)
 
-6) IF
+**IF**
 * Applicant Race: 1 = Native Hawaiian or Pacific Islander (4, 41, 42, 43, 44, or 45)
 
 AND
@@ -88,7 +88,7 @@ THEN
 
 * Categorize as Native Hawaiian or Pacific Islander (4)
 
-7) IF
+**IF**
 
 * Applicant Race: 1 = American Indian or Alaska Native (1)
 
@@ -98,7 +98,7 @@ AND
 
 AND
 
-*Applicant Race: 3, 4 and 5 are blank
+* Applicant Race: 3, 4 and 5 are blank
 
 AND
 
@@ -107,7 +107,7 @@ AND
 THEN
 * Categorize as American Indian or Alaska Native (1)
 
-8) IF
+**IF**
 
 * Applicant Race: 1 = 2, 22, 23, 24, 25, 26 or 27
 
@@ -117,7 +117,7 @@ AND
 
 AND
 
-*Applicant Race: 3, 4 and 5 are blank
+* Applicant Race: 3, 4 and 5 are blank
 
 AND
 
@@ -126,7 +126,7 @@ AND
 THEN
 * Categorize as Asian (2)
 
-9) IF
+**IF**
 
 * Applicant Race: 1 = Black or African American (3)
 
@@ -136,7 +136,7 @@ AND
 
 AND
 
-*Applicant Race: 3, 4 and 5 are blank
+* Applicant Race: 3, 4 and 5 are blank
 
 AND
 
@@ -145,7 +145,7 @@ AND
 THEN
 * Categorize as Black or African American (3)
 
-10) IF
+**IF**
 
 * Applicant Race: 1 = Native Hawaiian or Pacific Islander (4, 41, 42, 43 or 44)
 
@@ -155,7 +155,7 @@ AND
 
 AND
 
-*Applicant Race: 3, 4 and 5 are blank
+* Applicant Race: 3, 4 and 5 are blank
 
 AND
 
@@ -164,7 +164,7 @@ AND
 THEN
 * Categorize as Native Hawaiian or Pacific Islander (4)
 
-11) IF
+**IF**
 * Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 2, 21, 22, 23, 24, 25, 26, 27 or 5
 
 AND
@@ -175,7 +175,7 @@ THEN
 
 * Categorize as Asian (2)
 
-12) IF
+**IF**
 * Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 4, 41, 42, 43, 44 or 5
 
 AND
