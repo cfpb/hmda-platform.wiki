@@ -98,6 +98,10 @@ AND
 
 AND
 
+*Applicant Race: 3, 4 and 5 are blank
+
+AND
+
 * Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
 
 THEN
@@ -110,6 +114,10 @@ IF
 AND
 
 * Applicant Race: 2 is White (5)
+
+AND
+
+*Applicant Race: 3, 4 and 5 are blank
 
 AND
 
@@ -128,6 +136,10 @@ AND
 
 AND
 
+*Applicant Race: 3, 4 and 5 are blank
+
+AND
+
 * Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
 
 THEN
@@ -140,6 +152,10 @@ IF
 AND
 
 * Applicant Race: 2 is White (5)
+
+AND
+
+*Applicant Race: 3, 4 and 5 are blank
 
 AND
 
