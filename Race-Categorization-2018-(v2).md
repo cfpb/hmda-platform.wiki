@@ -86,9 +86,29 @@ AND
 
 THEN
 
-* Categorize as Native Hawaiian or Pacific Islander (1)
+* Categorize as Native Hawaiian or Pacific Islander (4)
 
-KO: Add condition detailing if Only minority races of the same disaggregated/aggregate category exist in Race: 1-5, then categorize as that minority. 
+IF
+* Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 2, 21, 22, 23, 24, 25, 26 and 27
+
+AND
+
+* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+
+THEN
+
+* Categorize as Asian (2)
+
+IF
+* Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 4, 41, 42, 43 or 44
+
+AND
+
+* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+
+THEN
+
+* Categorize as Native Hawaiian or Pacific Islander (2)
 
 IF
 
