@@ -9,7 +9,7 @@ IF
 
 ## Free Form Text Only
 
-IF
+1) IF
 * Race of Applicant or Borrower: 1 is blank
 
 THEN
@@ -18,7 +18,7 @@ THEN
 
 ## Race Not Available
 
-IF
+2) IF
 
 * Applicant Race: 1 = 6 or 7
 
@@ -28,7 +28,7 @@ THEN
 
 ## Minority Race
 
-IF
+3) IF
 * Applicant Race: 1 = American Indian or Alaska Native (1)
 
 AND
@@ -43,7 +43,7 @@ THEN
 
 * Categorize as American Indian or Alaska Native (1)
 
-IF
+4) IF
 * Applicant Race: 1 = Asian (2, 22, 23, 24, 25, 26 or 27)
 
 AND
@@ -58,7 +58,7 @@ THEN
 
 * Categorize as Asian (2)
 
-IF
+5) IF
 * Applicant Race: 1 = Black or African American (3)
 
 AND
@@ -73,7 +73,7 @@ THEN
 
 * Categorize as Black or African American (3)
 
-IF
+6) IF
 * Applicant Race: 1 = Native Hawaiian or Pacific Islander (4, 41, 42, 43, 44, or 45)
 
 AND
@@ -88,7 +88,7 @@ THEN
 
 * Categorize as Native Hawaiian or Pacific Islander (4)
 
-IF
+7) IF
 
 * Applicant Race: 1 = American Indian or Alaska Native (1)
 
@@ -107,7 +107,7 @@ AND
 THEN
 * Categorize as American Indian or Alaska Native (1)
 
-IF
+8) IF
 
 * Applicant Race: 1 = 2, 22, 23, 24, 25, 26 or 27
 
@@ -126,7 +126,7 @@ AND
 THEN
 * Categorize as Asian (2)
 
-IF
+9) IF
 
 * Applicant Race: 1 = Black or African American (3)
 
@@ -145,7 +145,7 @@ AND
 THEN
 * Categorize as Black or African American (3)
 
-IF
+10) IF
 
 * Applicant Race: 1 = Native Hawaiian or Pacific Islander (4, 41, 42, 43 or 44)
 
@@ -164,7 +164,7 @@ AND
 THEN
 * Categorize as Native Hawaiian or Pacific Islander (4)
 
-IF
+11) IF
 * Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 2, 21, 22, 23, 24, 25, 26, 27 or 5
 
 AND
@@ -175,7 +175,7 @@ THEN
 
 * Categorize as Asian (2)
 
-IF
+12) IF
 * Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 4, 41, 42, 43, 44 or 5
 
 AND
