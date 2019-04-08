@@ -5,8 +5,6 @@ IF
 
 * Applicant Race: 1, 2, 3, 4 or 5 is 41, 42, 43, 44, and/or 45, then Applicant Race in that field is aggregated to Native Hawaiian or Other Pacific Islander (Any code beginning in 4 is aggregated to Native Hawaaian or Pacific Islander) 
 
-* Disaggregated applicant races are aggregated up and counted only once (i.e. reporting three different Asian subcategories still just rolls up to Asian).
-
 ## Free Form Text Only
 
 **IF**
@@ -186,10 +184,9 @@ THEN
 
 * Categorize as Native Hawaiian or Pacific Islander (2)
 
-
 ## Two or more minorities
 
-IF
+**IF**
 
 * Applicant has more than one minority race (1, 2 (21, 22, 23, 24, 25, 26 or 27), 3, or 4 (41, 42, 43, 44, or 45) in more than 1 of the 5 race data fields)
 
@@ -201,10 +198,8 @@ THEN
 
 * Categorize as 2 or more minority races
 
-
-
 ## White
-IF
+**IF**
 
 * Applicant Race: 1 = 5  
 
@@ -226,7 +221,7 @@ THEN
 
 ## Joint
 
-IF
+**IF**
 
 * Applicant Race 1, 2, 3, 4 or 5 has one or more minority race (1, 2, 21, 22, 23, 24, 25, 26, 27, 3, 4, 41, 42, 43, 44, or 45)
 
@@ -238,13 +233,14 @@ THEN
 
 * Categorize as Joint
 
-IF
+**IF**
 
 * Co-Applicant Race: 1, 2, 3, 4 or 5 has one or more minority race (1, 2 21, 22, 23, 24, 25, 26, 27, 3, 4, 41, 42, 43, 44, or 45)
 
 AND
 
 * Applicant Race: 1, 2, 3, 4 or 5 equals White 
+
 THEN
 
 * Categorize as Joint
