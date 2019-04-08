@@ -9,7 +9,7 @@ IF
 
 ## Free Form Text Only
 
-1) IF
+1. IF
 * Race of Applicant or Borrower: 1 is blank
 
 THEN
