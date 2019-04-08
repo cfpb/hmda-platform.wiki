@@ -214,7 +214,11 @@ AND
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 = 5, 6, 7, or 8
+* Co-applicant Race: 1 = 5, 6, 7, or 8
+
+AND
+
+* Co-applicant Race: 2, 3, 4 and 5 are blank
 
 THEN
 
