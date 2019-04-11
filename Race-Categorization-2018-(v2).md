@@ -3,7 +3,7 @@
 IF
 * Applicant Race: 1, 2, 3, 4 or 5 is 21, 22, 23, 24, 25, 26, and/or 27, then the Applicant Race in that field is aggregated to Asian (Any code beginning in 2 is aggregated to Asian). 
 
-* Applicant Race: 1, 2, 3, 4 or 5 is 41, 42, 43, 44, and/or 45, then Applicant Race in that field is aggregated to Native Hawaiian or Other Pacific Islander (Any code beginning in 4 is aggregated to Native Hawaaian or Pacific Islander) 
+* Applicant Race: 1, 2, 3, 4 or 5 is 41, 42, 43, or 44, then Applicant Race in that field is aggregated to Native Hawaiian or Other Pacific Islander (Any code beginning in 4 is aggregated to Native Hawaiian or Pacific Islander) 
 
 ## Free Form Text Only
 
@@ -72,7 +72,7 @@ THEN
 * Categorize as Black or African American 
 
 **IF**
-* Applicant Race: 1 = Native Hawaiian or Pacific Islander (4, 41, 42, 43, 44, or 45)
+* Applicant Race: 1 = Native Hawaiian or Pacific Islander (4, 41, 42, 43, 44)
 
 AND
 
@@ -188,7 +188,7 @@ THEN
 
 **IF**
 
-* Applicant has more than one minority race (1, 2 (21, 22, 23, 24, 25, 26 or 27), 3, or 4 (41, 42, 43, 44, or 45) in more than 1 of the 5 race data fields)
+* Applicant has more than one minority race (1, 2 (21, 22, 23, 24, 25, 26 or 27), 3, or 4 (41, 42, 43, 44) in more than 1 of the 5 race data fields)
 
 AND
 
@@ -224,7 +224,7 @@ THEN
 
 **IF**
 
-* Applicant Race 1, 2, 3, 4 or 5 has one or more minority race (1, 2, 21, 22, 23, 24, 25, 26, 27, 3, 4, 41, 42, 43, 44, or 45)
+* Applicant Race 1, 2, 3, 4 or 5 has one or more minority race (1, 2, 21, 22, 23, 24, 25, 26, 27, 3, 4, 41, 42, 43, or 44)
 
 AND
 
@@ -236,7 +236,7 @@ THEN
 
 **IF**
 
-* Co-Applicant Race: 1, 2, 3, 4 or 5 has one or more minority race (1, 2 21, 22, 23, 24, 25, 26, 27, 3, 4, 41, 42, 43, 44, or 45)
+* Co-Applicant Race: 1, 2, 3, 4 or 5 has one or more minority race (1, 2 21, 22, 23, 24, 25, 26, 27, 3, 4, 41, 42, 43, or 44)
 
 AND
 
