@@ -1,7 +1,7 @@
 ## Aggregation of Disaggregated Race Information
 
 IF
-* Applicant Race: 1, 2, 3, 4 or 5 is 21, 22, 23, 24, 25, 26, and/or 27, then the Applicant Race in that field is aggregated to Asian (Any code beginning in 2 is aggregated to Asian). 
+* Applicant Race: 1, 2, 3, 4 or 5 is 21, 22, 23, 24, 25, 26, and/or 27, then the Applicant Race in that field is aggregated to **Asian** (Any code beginning in 2 is aggregated to Asian). 
 
 * Applicant Race: 1, 2, 3, 4 or 5 is 41, 42, 43, or 44, then Applicant Race in that field is aggregated to Native Hawaiian or Other Pacific Islander (Any code beginning in 4 is aggregated to Native Hawaiian or Pacific Islander) 
 
