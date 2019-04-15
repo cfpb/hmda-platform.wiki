@@ -35,7 +35,7 @@ AND
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 
@@ -50,7 +50,7 @@ AND
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 
@@ -65,7 +65,7 @@ AND
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 
@@ -80,7 +80,7 @@ AND
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 
@@ -100,7 +100,7 @@ AND
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 * Categorize as American Indian or Alaska Native 
@@ -119,7 +119,7 @@ AND
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 * Categorize as Asian 
@@ -138,7 +138,7 @@ AND
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 * Categorize as Black or African American 
@@ -157,7 +157,7 @@ AND
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 * Categorize as Native Hawaiian or Pacific Islander 
@@ -167,7 +167,7 @@ THEN
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 
@@ -178,7 +178,7 @@ THEN
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 
@@ -192,7 +192,7 @@ THEN
 
 AND
 
-* Co-applicant Race: 1, 2, 3, 4, 5 does not equal White (5)
+* Co-applicant Race: 1, 2, 3, 4, or 5 does not equal White (5)
 
 THEN
 
