@@ -163,7 +163,7 @@ THEN
 * Categorize as Native Hawaiian or Pacific Islander 
 
 **IF**
-* Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 2, 21, 22, 23, 24, 25, 26, 27 or 5
+* Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 2, 21, 22, 23, 24, 25, 26, 27, or 5 or blanks
 
 AND
 
@@ -174,7 +174,7 @@ THEN
 * Categorize as Asian (2)
 
 **IF**
-* Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 4, 41, 42, 43, 44 or 5
+* Applicant Race: 1, 2, 3, 4 and 5 contain only some combination of 4, 41, 42, 43, 44, or 5 or blanks
 
 AND
 
