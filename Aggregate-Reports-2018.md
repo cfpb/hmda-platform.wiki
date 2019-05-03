@@ -292,3 +292,13 @@ This table includes the following dispositions:
 - Applications Withdrawn by Applicant: Action Taken = 4
 - File Closed for Incompleteness: Action Taken = 5
 
+
+
+## Related GitHub Tickets for Aggregate Reports
+[Table i: Reporting Financial Institutions](https://github.com/cfpb/hmda-platform/issues/2645)
+[Table 1: Applications by Tract](https://github.com/cfpb/hmda-platform/issues/2637)
+[Table 2: Loans Purchased by Tract](https://github.com/cfpb/hmda-platform/issues/2638)
+[Table 4.1: Applications by Race and Sex](https://github.com/cfpb/hmda-platform/issues/2639)
+[Table 4.X: Applications by Ethnicity and Sex](https://github.com/cfpb/hmda-platform/issues/2640)
+[Table 5: Applications by Income, Race, and Ethnicity](https://github.com/cfpb/hmda-platform/issues/2641)
+[Table 9: Applications by Median Age of Homes](https://github.com/cfpb/hmda-platform/issues/2644)
