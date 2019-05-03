@@ -1,4 +1,4 @@
-# Aggregate Report Tables 
+# Disclosure Report Tables 
 
 ## Name: Applications by Tract (Table 1)
 DISPOSITION OF LOAN APPLICATIONS, BY LOCATION OF PROPERTY AND TYPE OF LOAN
