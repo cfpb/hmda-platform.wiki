@@ -1,6 +1,6 @@
 # Disclosure Report Tables 
 
-## Name: Applications by Tract (Table 1)
+## Name: Applications by Tract
 DISPOSITION OF LOAN APPLICATIONS, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 
@@ -50,7 +50,7 @@ This table includes the following dispositions:
 - File Closed for Incompleteness: Action Taken = 5  
 
 
-## Name: Loans Purchased by Tract (Table 2)
+## Name: Loans Purchased by Tract 
 LOANS PURCHASED, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 
