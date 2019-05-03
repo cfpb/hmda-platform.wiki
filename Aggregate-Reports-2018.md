@@ -1,6 +1,6 @@
 # Aggregate Report Tables 
 
-## Name: Reporting Financial Institutions (Table i)
+## Name: Reporting Financial Institutions
 LIST OF FINANCIAL INSTITUTIONS WHOSE DATA MAKE UP THE 2018 MSA/MD AGGREGATE REPORT
 
 
@@ -24,7 +24,7 @@ LIST OF FINANCIAL INSTITUTIONS WHOSE DATA MAKE UP THE 2018 MSA/MD AGGREGATE REPO
 This table will not include any dispositions, as we will no longer distinguish between institutions who have a home or branch office in the MSA/MD and institutions who do not have a home or branch office in the MSA/MD.
 
 
-## Name: Applications by Tract (Table 1)
+## Name: Applications by Tract 
 DISPOSITION OF LOAN APPLICATIONS, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 
@@ -73,7 +73,7 @@ This table includes the following dispositions:
 - File Closed for Incompleteness: Action Taken = 5  
 
 
-## Name: Loans Purchased by Tract (Table 2)
+## Name: Loans Purchased by Tract 
 LOANS PURCHASED, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 
@@ -117,7 +117,7 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6 
 
 
-## Name: Applications by Race and Sex (Table 4.1)
+## Name: Applications by Race and Sex 
 DISPOSITION OF OF LOAN APPLICATIONS, BY RACE AND SEX OF APPLICANT
 
 `table:` Applications by Race and Sex  
@@ -153,7 +153,7 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6
 
 
-## Name: Applications by Ethnicity and Sex (Table 4.2)
+## Name: Applications by Ethnicity and Sex 
 DISPOSITION OF LOAN APPLICATIONS, BY ETHNICITY AND SEX OF APPLICANT
 
 `table:` Applications by Ethnicity and Sex  
@@ -191,7 +191,7 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6
 
 
-## Name: Applications by Income, Race, and Ethnicity (Table 5)  
+## Name: Applications by Income, Race, and Ethnicity 
 DISPOSITION OF LOAN APPLICATIONS, BY INCOME, RACE, AND ETHNICITY OF APPLICANT
 
 
@@ -247,7 +247,7 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6
 
 
-## Name: Applications by Median Age of Homes (Table 9)
+## Name: Applications by Median Age of Homes 
 DISPOSITION OF LOAN APPLICATIONS, BY MEDIAN AGE OF HOMES AND TYPE OF LOAN
 
 `table:` Applications by Median Age of Homes
