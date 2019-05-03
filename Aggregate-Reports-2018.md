@@ -301,4 +301,4 @@ This table includes the following dispositions:
 [Applications by Race and Sex](https://github.com/cfpb/hmda-platform/issues/2639)  
 [Applications by Ethnicity and Sex](https://github.com/cfpb/hmda-platform/issues/2640)  
 [Applications by Income, Race, and Ethnicity](https://github.com/cfpb/hmda-platform/issues/2641)  
-[Table 9: Applications by Median Age of Homes](https://github.com/cfpb/hmda-platform/issues/2644)  
+[Applications by Median Age of Homes](https://github.com/cfpb/hmda-platform/issues/2644)  
