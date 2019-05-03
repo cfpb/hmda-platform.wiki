@@ -1,6 +1,6 @@
 # Aggregate Report Tables 
 
-## Name: Reporting Financial Institutions
+## Table Name: Reporting Financial Institutions
 LIST OF FINANCIAL INSTITUTIONS WHOSE DATA MAKE UP THE 2018 MSA/MD AGGREGATE REPORT
 
 
@@ -24,7 +24,7 @@ LIST OF FINANCIAL INSTITUTIONS WHOSE DATA MAKE UP THE 2018 MSA/MD AGGREGATE REPO
 This table will not include any dispositions, as we will no longer distinguish between institutions who have a home or branch office in the MSA/MD and institutions who do not have a home or branch office in the MSA/MD.
 
 
-## Name: Applications by Tract 
+## Table Name: Applications by Tract 
 DISPOSITION OF LOAN APPLICATIONS, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 
@@ -73,7 +73,7 @@ This table includes the following dispositions:
 - File Closed for Incompleteness: Action Taken = 5  
 
 
-## Name: Loans Purchased by Tract 
+## Table Name: Loans Purchased by Tract 
 LOANS PURCHASED, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 
@@ -117,7 +117,7 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6 
 
 
-## Name: Applications by Race and Sex 
+## Table Name: Applications by Race and Sex 
 DISPOSITION OF OF LOAN APPLICATIONS, BY RACE AND SEX OF APPLICANT
 
 `table:` Applications by Race and Sex  
@@ -153,7 +153,7 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6
 
 
-## Name: Applications by Ethnicity and Sex 
+## Table Name: Applications by Ethnicity and Sex 
 DISPOSITION OF LOAN APPLICATIONS, BY ETHNICITY AND SEX OF APPLICANT
 
 `table:` Applications by Ethnicity and Sex  
@@ -191,7 +191,7 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6
 
 
-## Name: Applications by Income, Race, and Ethnicity 
+## Table Name: Applications by Income, Race, and Ethnicity 
 DISPOSITION OF LOAN APPLICATIONS, BY INCOME, RACE, AND ETHNICITY OF APPLICANT
 
 
@@ -247,7 +247,7 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6
 
 
-## Name: Applications by Median Age of Homes 
+## Table Name: Applications by Median Age of Homes 
 DISPOSITION OF LOAN APPLICATIONS, BY MEDIAN AGE OF HOMES AND TYPE OF LOAN
 
 `table:` Applications by Median Age of Homes
@@ -295,10 +295,10 @@ This table includes the following dispositions:
 
 
 ## Related GitHub Tickets for Aggregate Reports
-[Table i: Reporting Financial Institutions](https://github.com/cfpb/hmda-platform/issues/2645)  
-[Table 1: Applications by Tract](https://github.com/cfpb/hmda-platform/issues/2637)  
-[Table 2: Loans Purchased by Tract](https://github.com/cfpb/hmda-platform/issues/2638)  
-[Table 4.1: Applications by Race and Sex](https://github.com/cfpb/hmda-platform/issues/2639)  
-[Table 4.X: Applications by Ethnicity and Sex](https://github.com/cfpb/hmda-platform/issues/2640)  
-[Table 5: Applications by Income, Race, and Ethnicity](https://github.com/cfpb/hmda-platform/issues/2641)  
+[Reporting Financial Institutions](https://github.com/cfpb/hmda-platform/issues/2645)  
+[Applications by Tract](https://github.com/cfpb/hmda-platform/issues/2637)  
+[Loans Purchased by Tract](https://github.com/cfpb/hmda-platform/issues/2638)  
+[Applications by Race and Sex](https://github.com/cfpb/hmda-platform/issues/2639)  
+[Applications by Ethnicity and Sex](https://github.com/cfpb/hmda-platform/issues/2640)  
+[Applications by Income, Race, and Ethnicity](https://github.com/cfpb/hmda-platform/issues/2641)  
 [Table 9: Applications by Median Age of Homes](https://github.com/cfpb/hmda-platform/issues/2644)  
