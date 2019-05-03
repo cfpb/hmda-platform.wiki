@@ -93,3 +93,8 @@ This table includes the following dispositions:
 
 **Action Taken**  
 - Purchased Loans: Action Taken = 6 
+
+
+### Related GitHub Tickets for Disclosure Reports
+[Table 1: Applications by Tract](https://github.com/cfpb/hmda-platform/issues/2543)
+[Table 2: Loans Purchased by Tract](https://github.com/cfpb/hmda-platform/issues/2615)
