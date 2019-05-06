@@ -228,9 +228,9 @@ None
 `type`: Aggregate  
 `desc`: Disposition of loan applications by income, race and ethnicity of applicant  
 `year`
-`report-date`
-`year` 2018
-`applicantincomes`
+`report-date`   
+`year` 2018   
+`applicantincomes`   
 
 [2017 Report Example](https://ffiec.cfpb.gov/data-publication/aggregate-reports/2017/MD/47894/5-1)
 
