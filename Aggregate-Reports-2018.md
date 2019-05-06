@@ -227,7 +227,7 @@ None
 `table`: Table 5: Applications by Income, Race, and Ethnicity  
 `type`: Aggregate  
 `desc`: Disposition of loan applications by income, race and ethnicity of applicant  
-`year`
+`year`   
 `report-date`   
 `year` 2018   
 `applicantincomes`   
