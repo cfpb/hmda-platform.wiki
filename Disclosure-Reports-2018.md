@@ -5,8 +5,8 @@ DISPOSITION OF LOAN APPLICATIONS, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 
 ### Report Structure
-`lei`
-`institution name`
+`lei`  
+`institution name`   
 `table:` Applications by Tract   
 `type:` Aggregate  
 `desc:` Disposition of loan applications, by location of property and type of loan  
