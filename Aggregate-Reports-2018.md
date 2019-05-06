@@ -1,12 +1,19 @@
 # Aggregate Report Tables 
+While 2018 Aggregate reports derive from the 2017 Aggregate reports, some tables contain differences from the prior year. These differences are outlined below in each table section.
 
-## Table Name: Reporting Financial Institutions
+Users should take note that the change in reporting thresholds need to be accounted for in time-series analysis of the reports.
+
+## Table i: Reporting Financial Institutions
 LIST OF FINANCIAL INSTITUTIONS WHOSE DATA MAKE UP THE 2018 MSA/MD AGGREGATE REPORT
+
+
+### Changes from 2017
+None
 
 
 ### Report Structure
 
-`table:` Reporting Financial Institutions  
+`table:` Table i: Reporting Financial Institutions  
 `type:` Aggregate  
 `desc:` List Of Financial Institutions Whose Data Make Up The 2018 MSA/MD Aggregate Report  
 `year`  
@@ -24,13 +31,17 @@ LIST OF FINANCIAL INSTITUTIONS WHOSE DATA MAKE UP THE 2018 MSA/MD AGGREGATE REPO
 This table will not include any dispositions, as we will no longer distinguish between institutions who have a home or branch office in the MSA/MD and institutions who do not have a home or branch office in the MSA/MD.
 
 
-## Table Name: Applications by Tract 
+## Table 1: Applications by Tract 
 DISPOSITION OF LOAN APPLICATIONS, BY LOCATION OF PROPERTY AND TYPE OF LOAN
+
+
+### Changes from 2017
+Table 1 no longer contains data from the FFIEC and Census relating to minority population percentage and median income.
 
 
 ### Report Structure
 
-`table:` Applications by Tract   
+`table:` Table 1: Applications by Tract   
 `type:` Aggregate  
 `desc:` Disposition of loan applications, by location of property and type of loan  
 `year:` 2018  
@@ -73,13 +84,16 @@ This table includes the following dispositions:
 - File Closed for Incompleteness: Action Taken = 5  
 
 
-## Table Name: Loans Purchased by Tract 
+## Table 2: Loans Purchased by Tract 
 LOANS PURCHASED, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 
+### Changes from 2017
+None
+
 ### Report Structure
 
-`table:` Loans Purchased by Tract  
+`table:` Table 2: Loans Purchased by Tract  
 `type:` Aggregate  
 `desc:` Disposition of loan applications, by location of property and type of loan  
 `year:` 2018  
@@ -117,10 +131,16 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6 
 
 
-## Table Name: Applications by Race and Sex 
+## Table 4.a: Applications by Race and Sex 
 DISPOSITION OF OF LOAN APPLICATIONS, BY RACE AND SEX OF APPLICANT
 
-`table:` Applications by Race and Sex  
+
+### Changes from 2017
+Table 4.a derives from table 4.1 but does not include ethnicity or income data. Ethnicity data can be found in table 4.b and income data can be found in table 5.
+
+
+### Report Structure
+`table:` Table 4.a: Applications by Race and Sex  
 `type:` Aggregate"  
 `desc:` Disposition of loan applications, by race and sex of applicant  
 `year` 2018  
@@ -153,10 +173,16 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6
 
 
-## Table Name: Applications by Ethnicity and Sex 
+## Table 4.b: Applications by Ethnicity and Sex 
 DISPOSITION OF LOAN APPLICATIONS, BY ETHNICITY AND SEX OF APPLICANT
 
-`table:` Applications by Ethnicity and Sex  
+
+### Changes from 2017
+Table 4.b derives from table 4.1 in 2017 but does not include race or income data. Race data can be found in table 4.a and income data can be found in table 5.
+
+
+### Report Structure
+`table:` Table 4.b: Applications by Ethnicity and Sex  
 `type:` Aggregate  
 `desc:` Disposition of loan applications, by ethnicity and sex of applicant  
 `year` 2018  
@@ -191,21 +217,22 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6
 
 
-## Table Name: Applications by Income, Race, and Ethnicity 
+## Table 5: Applications by Income, Race, and Ethnicity 
 DISPOSITION OF LOAN APPLICATIONS, BY INCOME, RACE, AND ETHNICITY OF APPLICANT
 
+### Changes from 2017
+None
 
 ### Report Structure
-
-[2017 Report Example](https://ffiec.cfpb.gov/data-publication/aggregate-reports/2017/MD/47894/5-1)
-
-`table`: Applications by Income, Race, and Ethnicity  
+`table`: Table 5: Applications by Income, Race, and Ethnicity  
 `type`: Aggregate  
 `desc`: Disposition of loan applications by income, race and ethnicity of applicant  
 `year`
 `report-date`
 `year` 2018
 `applicantincomes`
+
+[2017 Report Example](https://ffiec.cfpb.gov/data-publication/aggregate-reports/2017/MD/47894/5-1)
 
 
 ### Overall Table Filters
@@ -247,10 +274,14 @@ This table includes the following dispositions:
 - Purchased Loans: Action Taken = 6
 
 
-## Table Name: Applications by Median Age of Homes 
+## Table 9: Applications by Median Age of Homes 
 DISPOSITION OF LOAN APPLICATIONS, BY MEDIAN AGE OF HOMES AND TYPE OF LOAN
 
-`table:` Applications by Median Age of Homes
+### Changes from 2017
+None
+
+### Report Structure
+`table:` Table 9: Applications by Median Age of Homes
 `type:` Aggregate
 `desc:` Disposition of loan applications, by median age of homes and type of loan
 `year` 2018
