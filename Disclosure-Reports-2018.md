@@ -55,8 +55,8 @@ LOANS PURCHASED, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 
 ### Report Structure
-`lei`
-`institution name`
+`lei`   
+`institution name`   
 `table:` Loans Purchased by Tract  
 `type:` Aggregate  
 `desc:` Disposition of loan applications, by location of property and type of loan  
