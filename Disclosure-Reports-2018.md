@@ -1,7 +1,14 @@
 # Disclosure Report Tables 
+While 2018 Disclosure reports derive from the 2017 Disclosure reports, some tables contain differences from the prior year. These differences are outlined below in each table section.
+
+Users should take note that the change in reporting thresholds need to be accounted for in time-series analysis of the reports.
+
 
 ## Name: Applications by Tract
 DISPOSITION OF LOAN APPLICATIONS, BY LOCATION OF PROPERTY AND TYPE OF LOAN
+
+### Changes from 2017
+Table 1 no longer contains data from the FFIEC and Census relating to minority population percentage and median income.  
 
 
 ### Report Structure
