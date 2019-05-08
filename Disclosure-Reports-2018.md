@@ -4,7 +4,7 @@ While 2018 Disclosure reports derive from the 2017 Disclosure reports, some tabl
 Users should take note that the change in reporting thresholds need to be accounted for in time-series analysis of the reports.
 
 
-## Name: Applications by Tract
+## Name: Table 1: Applications by Tract
 DISPOSITION OF LOAN APPLICATIONS, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 ### Changes from 2017
@@ -57,7 +57,7 @@ This table includes the following dispositions:
 - File Closed for Incompleteness: Action Taken = 5  
 
 
-## Name: Loans Purchased by Tract 
+## Name: Table 2: Loans Purchased by Tract 
 LOANS PURCHASED, BY LOCATION OF PROPERTY AND TYPE OF LOAN
 
 
