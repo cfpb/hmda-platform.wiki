@@ -86,13 +86,13 @@ THEN
 
 * Categorize as Native Hawaiian or Pacific Islander 
 
-**IF**
+**IF**"If Race of App: 1 is American Indian OR White AND Race of App 2: is White or American Indian, THEN..." and change that for each of the minority race categories
 
-* Applicant Race: 1 = American Indian or Alaska Native (1)
+* Applicant Race: 1 = American Indian or Alaska Native (1) or White (5)
 
 AND
 
-* Applicant Race: 2 is White (5)
+* Applicant Race: 2 is White (5) or American Indian or Alaska Native 
 
 AND
 
@@ -107,11 +107,11 @@ THEN
 
 **IF**
 
-* Applicant Race: 1 = 2, 22, 23, 24, 25, 26 or 27
+* Applicant Race: 1 = Asian (2, 22, 23, 24, 25, 26, 27) or White (5)
 
 AND
 
-* Applicant Race: 2 is White (5)
+* Applicant Race: 2 is White (5) or Asian (2, 22, 23, 24, 25, 26, 27)
 
 AND
 
@@ -126,11 +126,11 @@ THEN
 
 **IF**
 
-* Applicant Race: 1 = Black or African American (3)
+* Applicant Race: 1 = Black or African American (3) or White (5)
 
 AND
 
-* Applicant Race: 2 is White (5)
+* Applicant Race: 2 is White (5) or Black or African American (3)
 
 AND
 
@@ -145,11 +145,11 @@ THEN
 
 **IF**
 
-* Applicant Race: 1 = Native Hawaiian or Pacific Islander (4, 41, 42, 43 or 44)
+* Applicant Race: 1 = Native Hawaiian or Pacific Islander (4, 41, 42, 43 or 44) or White (5)
 
 AND
 
-* Applicant Race: 2 is White (5)
+* Applicant Race: 2 is White (5) or Native Hawaiian or Pacific Islander (4, 41, 42, 43 or 44)
 
 AND
 
