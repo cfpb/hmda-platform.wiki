@@ -86,7 +86,7 @@ THEN
 
 * Categorize as Native Hawaiian or Pacific Islander 
 
-**IF**"If Race of App: 1 is American Indian OR White AND Race of App 2: is White or American Indian, THEN..." and change that for each of the minority race categories
+**IF**
 
 * Applicant Race: 1 = American Indian or Alaska Native (1) or White (5)
 
