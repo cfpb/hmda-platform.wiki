@@ -245,3 +245,15 @@ THEN
 ~~THEN~~
 
 ~~* Categorize as Joint~~
+
+**IF**
+
+* Co-Applicant Race: 1, 2, 3, 4 or 5 has one or more minority race (1, 2 21, 22, 23, 24, 25, 26, 27, 3, 4, 41, 42, 43, or 44) AND White (5)
+
+AND
+
+* Applicant Race: 1, 2, 3, 4 or 5 equals White
+
+THEN
+
+* Categorize as Joint
