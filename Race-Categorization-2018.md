@@ -92,7 +92,7 @@ THEN
 
 AND
 
-* Applicant Race: 2 is White (5) or American Indian or Alaska Native 
+* Applicant Race: 2 is White (5) or American Indian or Alaska Native (1)
 
 AND
 
