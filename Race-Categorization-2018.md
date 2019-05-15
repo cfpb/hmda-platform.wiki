@@ -252,7 +252,7 @@ THEN
 
 AND
 
-* Applicant Race: 1 equals White 
+* Applicant Race: 1 equals White (5)
 
 AND
 
