@@ -40,10 +40,20 @@ THEN
 * Categorize as Joint
 
 IF
-* Applicant Applicant Sex = 2 (Female)
+* Applicant Sex = 2 (Female)
 
 AND
 * Co-Applicant Sex equals 1 (Male) or 6 (Male and Female)
 
 THEN
 * Categorize as Joint
+
+IF
+* Applicant Sex = 6 (Male and Female)
+
+OR 
+* Co-Applicant Sex equals 6 (Male and Female)
+
+THEN
+* Categorize as Joint
+
