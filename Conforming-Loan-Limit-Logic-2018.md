@@ -1,4 +1,4 @@
-There are 4 possible values included in the conforming loan limit flag field:  
+There are 4 possible values included in the conforming loan limit flag field. FHFA periodically updates conforming loan limits, so this logic will need to be updated in future years when the conforming loan limits change. 
 - C (Conforming)
 - NC (Nonconforming)
 - U (Undetermined)
