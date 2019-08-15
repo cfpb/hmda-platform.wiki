@@ -1,3 +1,4 @@
+**This wiki explains how ethnicity, race, sex, and confirming loan limit derived fields are categorized.**
 # Ethnicity
 ## Aggregation of Disaggregated Ethnicity Information
 
