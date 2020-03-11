@@ -12,7 +12,7 @@ Logic to determine which value (these should be completed in the order listed):
 3) If Lien Status =1, and Total Units = 2, and Loan Amount is  <= $580,150.00  = C
 4) If Lien Status =1, and Total Units = 3, and Loan Amount is  <= $701,250.00 = C
 5) If Lien Status =1, and Total Units = 4, and Loan Amount is  <= $871,450.00 = C
-6) If Lien Status =1, and Total Units = 1, and Loan Amount is  > $721,150.00 = NC
+6) If Lien Status =1, and Total Units = 1, and Loan Amount is  > $721,050.00 = NC
 7) If Lien Status =1, and Total Units = 2, and Loan Amount is  > $923,050.00 = NC
 8) If Lien Status =1, and Total Units = 3, and Loan Amount is  > $1,115,800.00 = NC
 9) If Lien Status =1, and Total Units =4, and Loan Amount is  > $1,386,650.00 = NC
