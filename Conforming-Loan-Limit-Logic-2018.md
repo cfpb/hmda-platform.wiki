@@ -6,7 +6,8 @@ There are 4 possible values included in the conforming loan limit flag field. FH
 
 Logic to determine which value (these should be completed in the order listed):
 
-**A.** The steps below do not require referencing outside data & can be determined using just the information in the LAR record. 
+**A.** The steps below do not require referencing outside data & can be determined using just the information in the LAR record. The dollar values below come from the [FHFA conforming loan limit](https://www.fhfa.gov/DataTools/Downloads/Pages/Conforming-Loan-Limits.aspx) data. The values in items 2-5 are the base loan limits for 1, 2, 3, and 4 unit properties respectively. The values in items 6-9 are the maximum values in the FHFA data (sort the Excel sheet high to low to find them). These maximums are adjustments to the base limits for certain high-cost geographies, such as Hawaii. These data are updated annually, the below table uses 2018 limits.
+
 1) If Total Units >= 5, assign a value of NA 
 2) If Lien Status =1, and Total Units = 1, and Loan Amount is <= $453,100.00, assign a value of C
 3) If Lien Status =1, and Total Units = 2, and Loan Amount is  <= $580,150.00  = C
@@ -15,7 +16,7 @@ Logic to determine which value (these should be completed in the order listed):
 6) If Lien Status =1, and Total Units = 1, and Loan Amount is  > $721,050.00 = NC
 7) If Lien Status =1, and Total Units = 2, and Loan Amount is  > $923,050.00 = NC
 8) If Lien Status =1, and Total Units = 3, and Loan Amount is  > $1,115,800.00 = NC
-9) If Lien Status =1, and Total Units =4, and Loan Amount is  > $1,386,650.00 = NC
+9) If Lien Status =1, and Total Units = 4, and Loan Amount is  > $1,386,650.00 = NC
 10) If Lien Status =2, and Total Units = 1, and Loan Amount is <= $226,550.00 = C
 11) If Lien Status =2, and Total Units = 2, and Loan Amount is <= $290,075.00 = C
 12) If Lien Status =2, and Total Units = 3, and Loan Amount is <= $350,625.00 = C
