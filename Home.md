@@ -21,8 +21,8 @@ Our team doesn't actively maintain this Wiki. Rather, we actively maintains the 
 - [HMDA Census data ETL tool](https://github.com/cfpb/hmda-census)
 - [HMDA Data Science Kit](https://github.com/cfpb/HMDA_Data_Science_Kit)
 - [HMDA Platform](https://github.com/cfpb/hmda-platform/)
-- [HMDA Frontend]
-- [HMDA Help\(https://github.com/cfpb/hmda-help)
+- [HMDA Frontend](https://github.com/cfpb/hmda-frontend)
+- [HMDA Help](https://github.com/cfpb/hmda-help)
 - [HMDA Test Files](https://github.com/cfpb/hmda-test-files)
 - [HMDA Platform API Docs](https://github.com/cfpb/hmda-platform-api-docs)
 - [LARFT: LAR formatting tool](https://github.com/cfpb/hmda-platform-larft)
