@@ -156,8 +156,8 @@ Table 4.a derives from table 4.1 but does not include ethnicity or income data. 
 ### Race and Sex Characteristics  
 
 **Race and Sex Characteristics**  
-- [Race](https://github.com/cfpb/hmda-platform/wiki/Race-Categorization-2018-(v2))  
-- [Sex](https://github.com/cfpb/hmda-platform/wiki/Sex-Categorization-v2)  
+- [Race](https://github.com/cfpb/hmda-platform/wiki/Race-Categorization-2018)  
+- [Sex](https://github.com/cfpb/hmda-platform/wiki/Sex-Categorization-2018)  
 
 
 ### Dispositions  
