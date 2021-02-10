@@ -12,7 +12,7 @@ The values in items 2-5 are the base loan limits for 1, 2, 3, and 4 unit propert
 
 **A.** When no state or county identifiers are present:
 
-1) If Total Units >= 5, assign a value of NA 
+1) If Total Units >= 5, assign a value of NA (applies regardless of geography)
 2) If Lien Status =1, and Total Units = 1, and Loan Amount is <= $453,100.00, assign a value of C
 3) If Lien Status =1, and Total Units = 2, and Loan Amount is  <= $580,150.00  = C
 4) If Lien Status =1, and Total Units = 3, and Loan Amount is  <= $701,250.00 = C
