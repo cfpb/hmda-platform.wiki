@@ -6,7 +6,11 @@ There are 4 possible values included in the conforming loan limit flag field. FH
 
 Logic to determine which value (these should be completed in the order listed):
 
-**A.** The steps below do not require referencing outside data & can be determined using just the information in the LAR record. The dollar values below come from the [FHFA conforming loan limit](https://www.fhfa.gov/DataTools/Downloads/Pages/Conforming-Loan-Limits.aspx) data. The values in items 2-5 are the base loan limits for 1, 2, 3, and 4 unit properties respectively. The values in items 6-9 are the maximum values in the FHFA data (sort the Excel sheet high to low to find them). These maximums are adjustments to the base limits for certain high-cost geographies, such as Hawaii. These data are updated annually, the below table uses 2018 limits.
+The steps below do not require referencing outside data & can be determined using just the information in the LAR record. The dollar values below come from the [FHFA conforming loan limit](https://www.fhfa.gov/DataTools/Downloads/Pages/Conforming-Loan-Limits.aspx) data. 
+
+The values in items 2-5 are the base loan limits for 1, 2, 3, and 4 unit properties respectively. The values in items 6-9 are the maximum values in the FHFA data (sort the Excel sheet high to low to find them). These maximums are adjustments to the base limits for certain high-cost geographies, such as Hawaii. These data are updated annually, the below table uses 2018 limits. 
+
+**A.** When no state or county identifiers are present:
 
 1) If Total Units >= 5, assign a value of NA 
 2) If Lien Status =1, and Total Units = 1, and Loan Amount is <= $453,100.00, assign a value of C
@@ -26,7 +30,7 @@ Logic to determine which value (these should be completed in the order listed):
 16) If Lien Status =2, and Total Units = 3, and Loan Amount is > $557,900.00 = NC
 17) If Lien Status =2, and Total Units = 2, and Loan Amount is > $693,325.00 = NC
 
-**B.** The steps below require referencing data in the FHFA's Conforming Loan Limit file AND require that County data is reported in the LAR. 
+**B.** County data is present but not state. The steps below require referencing data in the FHFA's Conforming Loan Limit file AND require that County data is reported in the LAR. 
 
 18) Lien Status = 1, Total Units = 1, Reference the 1 Unit Limit for the specific County reported. 
 - If Loan Amount is <= that limit, assign a value of C. 
@@ -53,7 +57,7 @@ Logic to determine which value (these should be completed in the order listed):
 - If Loan Amount is <= HALF of that limit, assign a value of C. 
 - If Loan Amount is > HALF of that limit, assign a value of NC
 
-**C.** The steps below require referencing data in the FHFA's Conforming Loan Limit file AND require that State is data is reported in the LAR (so these are the records where county is reported NA, but State is reported). 
+**C.** State data is present but not county. The steps below require referencing data in the FHFA's Conforming Loan Limit file AND require that State is data is reported in the LAR (so these are the records where county is reported NA, but State is reported). 
 
 26) Lien Status = 1, Total Units = 1, Reference the minimum and maximum conforming limits for the STATE for 1 unit. 
 - If Loan Amount is <= lowest possible limit for the state, assign a value of C
