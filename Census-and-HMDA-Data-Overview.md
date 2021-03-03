@@ -1,7 +1,7 @@
 ## HMDA Census/Demographic File Creation and Validation
 - [Census data creation repository](https://github.com/cfpb/hmda-census), for 2019 and onward data creation and reference.
-- [FFIEC Census Flat File extract](https://github.com/Kibrael/census_api/blob/master/ffiec_census_flat_file.ipynb), for 2018 and 2017 reference.
-- [MSA MD name mapping](https://github.com/Kibrael/census_api/blob/master/MSA_MD_desc.ipynb), for 2017 and 2018 reference.
+- [FFIEC Census Flat File extract](https://github.com/Kibrael/census_api/blob/master/ffiec_census_flat_file.ipynb), for 2018 and 2017 reference.-
+- [Census Output File Cuts for HMDA](https://github.com/cfpb/hmda-census/tree/master/output)
 
 ## HMDA Platform Census Data
 - [Base resource folder](https://raw.githubusercontent.com/cfpb/hmda-platform/v2.10.5/common/src/main/resources/)
