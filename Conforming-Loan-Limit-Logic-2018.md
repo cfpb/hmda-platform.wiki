@@ -6,7 +6,7 @@ There are 4 possible values included in the conforming loan limit flag field. FH
 
 Logic to determine which value (these should be completed in the order listed):
 
-The steps below do not require referencing outside data & can be determined using just the information in the LAR record. The dollar values below come from the [FHFA conforming loan limit](https://www.fhfa.gov/DataTools/Downloads/Pages/Conforming-Loan-Limits.aspx) data. 
+The steps below do not require referencing outside data & can be determined using just the information in the LAR record. The dollar values below come from the [FHFA conforming loan limit](https://www.fhfa.gov/DataTools/Downloads/Pages/Conforming-Loan-Limit.aspx) data. 
 
 The values in items 2-5 are the base loan limits for 1, 2, 3, and 4 unit properties respectively. The values in items 6-9 are the maximum values in the FHFA data (sort the Excel sheet high to low to find them). These maximums are adjustments to the base limits for certain high-cost geographies, such as Hawaii. These data are updated annually, the below table uses 2018 limits. 
 
