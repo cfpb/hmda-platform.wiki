@@ -164,7 +164,6 @@ Table 4.a derives from table 4.1 but does not include ethnicity or income data. 
 This table includes the following dispositions:  
 
 **Action Taken**  
-- Applications Received: Action Taken = 1, 2, 3, 4, and 5  
 - Loans Originated: Action Taken = 1  
 - Applications Approved but not Accepted: Action Taken = 2  
 - Applications Denied by Financial Institution: Action Taken = 3  
@@ -208,7 +207,6 @@ Table 4.b derives from table 4.1 in 2017 but does not include race or income dat
 This table includes the following dispositions:  
 
 **Action Taken**  
-- Applications Received: Action Taken = 1, 2, 3, 4, and 5  
 - Loans Originated: Action Taken = 1  
 - Applications Approved but not Accepted: Action Taken = 2  
 - Applications Denied by Financial Institution: Action Taken = 3  
