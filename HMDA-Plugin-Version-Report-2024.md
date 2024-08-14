@@ -5,7 +5,7 @@ HMDA Plugin Version Report
 
 | Plugin                         | Version          | Deprecated/Should Be Updated?                |
 |--------------------------------|------------------|----------------------------------------------|
-| Logback                        | 1.2.1            | Yes, supported version 1.5x                  |
+| Logback                        | 1.2.1            | No                  |
 | Scala Test                     | 3.0.8            | No                                           |
 | Scala Check                    | 1.17.0           | No                                           |
 | Akka                           | 2.8.5            | No                                           |
@@ -15,13 +15,12 @@ HMDA Plugin Version Report
 | Akka Cors                      | 1.2.0            | No                                           |
 | Akka Kafka                     | 2.0.2            | No                                           |
 | Circe                          | 0.14.5           | No                                           |
-| Akka Cassandra Persistence     | 1.1.1            | Yes - our system throws errors for Cassandra |
+| Akka Cassandra Persistence     | 1.1.1            | No |
 | Slick                          | 3.4.1            | No                                           |
 | Slick Postgres                 | 0.21.1           | No                                           |
 | Slick Postgres                 | 0.21.1           | No                                           |
 | Postgres JDBC                  | 46.2.0           | No                                           |
 | H2                             | 2.2.214          | No                                           |
-| Embedded Postgres (Flapdoodle) | 46.2.0           | Yes -> deprecated since 2018                 |
 | Keycloak                       | 22.0.1           | No                                           |
 | RestEasy                       | 6.2.4.Final      | No                                           |
 | Jboss Logging                  | 3.5.1.Final      | No                                           |
