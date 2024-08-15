@@ -30,7 +30,7 @@ HMDA Plugin Version Report
 | Embedded Kafka                 | 3.7.0            | No                                           |
 | Akka Quartz Scheduler          | 1.9.3-akka-2.6.x | No                                           |
 | Enumeratum                     | 1.7.2            | No                                           |
-| Enumeratum Circe               | 1.7.2            | No                 g                         |
+| Enumeratum Circe               | 1.7.2            | No                                          |
 | Monix                          | 3.4.1            | No                                           |
 | Lettuce                        | 6.2.4.RELEASE    | No                                           |
 | Java 8 Compat                  | 1.0.2            | No                                           |
