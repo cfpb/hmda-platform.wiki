@@ -1,7 +1,7 @@
 ## HMDA Census/Demographic File Creation and Validation
 - [`pyhmda` Census data parsing tool in the platform](https://github.com/cfpb/hmda-platform/blob/master/common/src/main/pyhmda/README.md) for 2024-present
-- [Census data creation repository](https://github.com/cfpb/hmda-census), for 2019-2024 data creation and reference.
-- [FFIEC Census Flat File extract](https://github.com/Kibrael/census_api/blob/master/ffiec_census_flat_file.ipynb), for 2018 and 2017 reference.
+- [Census data creation repository](https://github.com/cfpb/hmda-census), for 2019-2024 data creation and reference
+- [FFIEC Census Flat File extract](https://github.com/Kibrael/census_api/blob/master/ffiec_census_flat_file.ipynb), for 2018 and 2017 reference
 
 ## OMB Geographic Delineations 
 
